@@ -1,0 +1,11 @@
+function openHelp(title, explanation, steps, example) {
+    document.getElementById("modalTitle").innerText = title;
+    document.getElementById("modalExplain").innerText = explanation;
+    document.getElementById("modalSteps").innerText = steps;
+    document.getElementById("modalExample").innerText = example;
+    document.getElementById("helpModal").style.display = "flex";
+}
+
+function closeHelp() {
+    document.getElementById("helpModal").style.display = "none";
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Geometry | Alpha Math</title>
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+
+<header><h1>Geometry</h1></header>
+
+<div class="container lesson-grid">
+
+<div class="card">
+<h3>Angles</h3>
+<p>Measure rotation in degrees.</p>
+<button onclick="openHelp(
+'Angles',
+'Angles measure the turn between two lines.',
+'Step 1: Identify vertex\nStep 2: Use protractor',
+'Example: Right angle = 90°'
+)">Need Help?</button>
+</div>
+
+<div class="card">
+<h3>Perimeter</h3>
+<p>Total distance around a shape.</p>
+<button onclick="openHelp(
+'Perimeter',
+'Perimeter adds all side lengths.',
+'Step 1: Measure all sides\nStep 2: Add them together',
+'Example: Rectangle 3+3+4+4 = 14'
+)">Need Help?</button>
+</div>
+
+<div class="card">
+<h3>Area</h3>
+<p>Measure space inside a shape.</p>
+<button onclick="openHelp(
+'Area',
+'Area formula depends on shape.',
+'Step 1: Choose formula\nStep 2: Multiply values',
+'Example: Rectangle: l×w = 5×3 = 15'
+)">Need Help?</button>
+</div>
+
+</div>
+
+<p style="text-align:center;"><a href="index.html">← Back to Home</a></p>
+
+<div id="helpModal" class="modal">
+<div class="modal-content">
+<h2 id="modalTitle"></h2>
+<p id="modalExplain"></p>
+<p id="modalSteps"></p>
+<p><strong id="modalExample"></strong></p>
+<button onclick="closeHelp()">Close</button>
+</div>
+</div>
+
+<footer>© 2026 Alpha Interactive Learning</footer>
+</body>
+</html>

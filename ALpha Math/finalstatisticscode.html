@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Statistics | Alpha Math</title>
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+
+<header><h1>Statistics</h1></header>
+
+<div class="container lesson-grid">
+
+<div class="card">
+<h3>Mean</h3>
+<p>Average value of a set.</p>
+<button onclick="openHelp(
+'Mean',
+'Mean is sum of all values divided by count.',
+'Step 1: Add numbers\nStep 2: Divide by total count',
+'Example: (2+4+6)/3 = 4'
+)">Need Help?</button>
+</div>
+
+<div class="card">
+<h3>Median</h3>
+<p>Middle value of ordered set.</p>
+<button onclick="openHelp(
+'Median',
+'Arrange numbers ascending and find middle value.',
+'Step 1: Order numbers\nStep 2: Pick middle number',
+'Example: 3,5,7 → median = 5'
+)">Need Help?</button>
+</div>
+
+<div class="card">
+<h3>Mode</h3>
+<p>Most frequent value.</p>
+<button onclick="openHelp(
+'Mode',
+'Mode is the number that occurs most frequently.',
+'Step 1: Count occurrences\nStep 2: Identify max count',
+'Example: 2,2,3,4 → mode = 2'
+)">Need Help?</button>
+</div>
+
+</div>
+
+<p style="text-align:center;"><a href="index.html">← Back to Home</a></p>
+
+<div id="helpModal" class="modal">
+<div class="modal-content">
+<h2 id="modalTitle"></h2>
+<p id="modalExplain"></p>
+<p id="modalSteps"></p>
+<p><strong id="modalExample"></strong></p>
+<button onclick="closeHelp()">Close</button>
+</div>
+</div>
+
+<footer>© 2026 Alpha Interactive Learning</footer>
+</body>
+</html>

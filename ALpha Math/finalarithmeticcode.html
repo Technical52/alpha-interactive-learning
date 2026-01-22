@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Arithmetic | Alpha Math</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+<header><h1>Arithmetic</h1></header>
+
+<div class="container lesson-grid">
+
+<div class="card">
+<h3>Addition</h3>
+<p>Combine numbers to find a total.</p>
+<button onclick="openHelp(
+'Addition',
+'Addition combines numbers into one total.',
+'Step 1: Line numbers up\nStep 2: Add from right to left',
+'Example: 7 + 5 = 12'
+)">Need Help?</button>
+</div>
+
+<div class="card">
+<h3>Subtraction</h3>
+<p>Find the difference between numbers.</p>
+<button onclick="openHelp(
+'Subtraction',
+'Subtraction removes one value from another.',
+'Step 1: Identify larger number\nStep 2: Subtract smaller',
+'Example: 10 − 6 = 4'
+)">Need Help?</button>
+</div>
+
+<div class="card">
+<h3>Multiplication</h3>
+<p>Combine groups of numbers.</p>
+<button onclick="openHelp(
+'Multiplication',
+'Multiply numbers to find total groups.',
+'Step 1: Count groups\nStep 2: Multiply',
+'Example: 3 × 4 = 12'
+)">Need Help?</button>
+</div>
+
+<div class="card">
+<h3>Division</h3>
+<p>Split numbers into equal parts.</p>
+<button onclick="openHelp(
+'Division',
+'Division separates into equal portions.',
+'Step 1: Determine total\nStep 2: Divide by parts',
+'Example: 12 ÷ 4 = 3'
+)">Need Help?</button>
+</div>
+
+</div>
+
+<p style="text-align:center;"><a href="index.html">← Back to Home</a></p>
+
+<!-- Modal -->
+<div id="helpModal" class="modal">
+<div class="modal-content">
+<h2 id="modalTitle"></h2>
+<p id="modalExplain"></p>
+<p id="modalSteps"></p>
+<p><strong id="modalExample"></strong></p>
+<button onclick="closeHelp()">Close</button>
+</div>
+</div>
+
+<footer>© 2026 Alpha Interactive Learning</footer>
+</body>
+</html>

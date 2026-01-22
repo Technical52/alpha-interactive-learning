@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Calculus | Alpha Math</title>
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+
+<header><h1>Calculus</h1></header>
+
+<div class="container lesson-grid">
+
+<div class="card">
+<h3>Derivative</h3>
+<p>Rate of change of a function.</p>
+<button onclick="openHelp(
+'Derivative',
+'Derivative measures how function changes.',
+'Step 1: Apply derivative rules\nStep 2: Simplify',
+'Example: d/dx x² = 2x'
+)">Need Help?</button>
+</div>
+
+<div class="card">
+<h3>Integral</h3>
+<p>Accumulation of quantity.</p>
+<button onclick="openHelp(
+'Integral',
+'Integral sums small parts into total.',
+'Step 1: Identify function\nStep 2: Apply integration formula',
+'Example: ∫x dx = x²/2 + C'
+)">Need Help?</button>
+</div>
+
+</div>
+
+<p style="text-align:center;"><a href="index.html">← Back to Home</a></p>
+
+<div id="helpModal" class="modal">
+<div class="modal-content">
+<h2 id="modalTitle"></h2>
+<p id="modalExplain"></p>
+<p id="modalSteps"></p>
+<p><strong id="modalExample"></strong></p>
+<button onclick="closeHelp()">Close</button>
+</div>
+</div>
+
+<footer>© 2026 Alpha Interactive Learning</footer>
+</body>
+</html>

@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Alpha Math | Intelligent Learning</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Roboto, Arial, sans-serif;
+            background-color: #f4f6f9;
+            color: #1f2933;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(135deg, #0a1f44, #102a63);
+            color: white;
+            padding: 70px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        /* NAV BUTTONS */
+        .button-container {
+            margin-top: 40px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .button-container a {
+            text-decoration: none;
+            background-color: #2563eb;
+            color: white;
+            padding: 14px 28px;
+            border-radius: 10px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .button-container a:hover {
+            background-color: #1e40af;
+            transform: translateY(-2px);
+        }
+
+        /* SECTIONS */
+        section {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        section h2 {
+            font-size: 2.2rem;
+            color: #0a1f44;
+            margin-bottom: 10px;
+        }
+
+        section p {
+            max-width: 700px;
+            font-size: 1.05rem;
+            margin-bottom: 40px;
+            color: #374151;
+        }
+
+        /* CARD GRID */
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background-color: white;
+            border-radius: 16px;
+            padding: 30px 25px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+        }
+
+        .icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: #111827;
+        }
+
+        .card span {
+            font-size: 0.95rem;
+            color: #4b5563;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #0a1f44;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 60px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+
+<header id="home">
+    <h1>Alpha Math</h1>
+    <p>The Beginning of Intelligent Mathematical Learning</p>
+
+    <div class="button-container">
+        <a href="#arithmetic">Arithmetic</a>
+        <a href="#algebra">Algebra</a>
+        <a href="#geometry">Geometry</a>
+        <a href="#trigonometry">Trigonometry</a>
+        <a href="#calculus">Calculus</a>
+        <a href="#statistics">Statistics</a>
+    </div>
+</header>
+
+<!-- ARITHMETIC -->
+<section id="arithmetic">
+    <h2>Arithmetic</h2>
+    <p>Build strong numerical foundations used in everyday life and advanced mathematics.</p>
+
+    <div class="card-grid">
+        <div class="card">
+            <div class="icon">➕</div>
+            <h3>Addition</h3>
+            <span>Combine values and understand numerical growth.</span>
+        </div>
+        <div class="card">
+            <div class="icon">➖</div>
+            <h3>Subtraction</h3>
+            <span>Understand difference and balance.</span>
+        </div>
+        <div class="card">
+            <div class="icon">✖️</div>
+            <h3>Multiplication</h3>
+            <span>Scale numbers efficiently.</span>
+        </div>
+        <div class="card">
+            <div class="icon">➗</div>
+            <h3>Division</h3>
+            <span>Partition values with precision.</span>
+        </div>
+    </div>
+</section>
+
+<!-- ALGEBRA -->
+<section id="algebra">
+    <h2>Algebra</h2>
+    <p>Learn how symbols and equations describe real-world relationships.</p>
+
+    <div class="card-grid">
+        <div class="card">
+            <div class="icon">𝓍</div>
+            <h3>Variables</h3>
+            <span>Represent unknown values.</span>
+        </div>
+        <div class="card">
+            <div class="icon">＝</div>
+            <h3>Equations</h3>
+            <span>Solve mathematical statements.</span>
+        </div>
+        <div class="card">
+            <div class="icon">📈</div>
+            <h3>Functions</h3>
+            <span>Understand input-output relationships.</span>
+        </div>
+    </div>
+</section>
+
+<!-- GEOMETRY -->
+<section id="geometry">
+    <h2>Geometry</h2>
+    <p>Explore shapes, space, and the structure of the physical world.</p>
+
+    <div class="card-grid">
+        <div class="card">
+            <div class="icon">📐</div>
+            <h3>Angles</h3>
+            <span>Measure direction and orientation.</span>
+        </div>
+        <div class="card">
+            <div class="icon">⬛</div>
+            <h3>Shapes</h3>
+            <span>Understand form and symmetry.</span>
+        </div>
+        <div class="card">
+            <div class="icon">📏</div>
+            <h3>Measurements</h3>
+            <span>Calculate size and distance.</span>
+        </div>
+    </div>
+</section>
+
+<!-- TRIGONOMETRY -->
+<section id="trigonometry">
+    <h2>Trigonometry</h2>
+    <p>Study the relationship between angles and sides of triangles.</p>
+
+    <div class="card-grid">
+        <div class="card">
+            <div class="icon">△</div>
+            <h3>Triangles</h3>
+            <span>Core trigonometric structures.</span>
+        </div>
+        <div class="card">
+            <div class="icon">sin</div>
+            <h3>Sine & Cosine</h3>
+            <span>Wave and motion analysis.</span>
+        </div>
+        <div class="card">
+            <div class="icon">📊</div>
+            <h3>Graphs</h3>
+            <span>Visualize periodic behavior.</span>
+        </div>
+    </div>
+</section>
+
+<!-- CALCULUS -->
+<section id="calculus">
+    <h2>Calculus</h2>
+    <p>The mathematics of change, motion, and optimization.</p>
+
+    <div class="card-grid">
+        <div class="card">
+            <div class="icon">∂</div>
+            <h3>Derivatives</h3>
+            <span>Rate of change.</span>
+        </div>
+        <div class="card">
+            <div class="icon">∫</div>
+            <h3>Integrals</h3>
+            <span>Accumulated quantities.</span>
+        </div>
+        <div class="card">
+            <div class="icon">⚙️</div>
+            <h3>Applications</h3>
+            <span>Physics, engineering, AI.</span>
+        </div>
+    </div>
+</section>
+
+<!-- STATISTICS -->
+<section id="statistics">
+    <h2>Statistics</h2>
+    <p>Analyze data to make intelligent decisions.</p>
+
+    <div class="card-grid">
+        <div class="card">
+            <div class="icon">📊</div>
+            <h3>Data</h3>
+            <span>Collect and organize information.</span>
+        </div>
+        <div class="card">
+            <div class="icon">🎲</div>
+            <h3>Probability</h3>
+            <span>Predict outcomes.</span>
+        </div>
+        <div class="card">
+            <div class="icon">📉</div>
+            <h3>Analysis</h3>
+            <span>Discover patterns.</span>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 Alpha Technology — Alpha Math Platform
+</footer>
+
+</body>
+</html>

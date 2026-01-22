@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Trigonometry | Alpha Math</title>
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+
+<header><h1>Trigonometry</h1></header>
+
+<div class="container lesson-grid">
+
+<div class="card">
+<h3>Sine</h3>
+<p>Opposite / Hypotenuse</p>
+<button onclick="openHelp(
+'Sine',
+'Sine ratio: opposite/hypotenuse.',
+'Step 1: Identify opposite side\nStep 2: Identify hypotenuse\nStep 3: Divide',
+'Example: sin(30°) = 3/6 = 0.5'
+)">Need Help?</button>
+</div>
+
+<div class="card">
+<h3>Cosine</h3>
+<p>Adjacent / Hypotenuse</p>
+<button onclick="openHelp(
+'Cosine',
+'Cosine ratio: adjacent/hypotenuse.',
+'Step 1: Identify adjacent side\nStep 2: Identify hypotenuse\nStep 3: Divide',
+'Example: cos(60°) = 3/6 = 0.5'
+)">Need Help?</button>
+</div>
+
+<div class="card">
+<h3>Tangent</h3>
+<p>Opposite / Adjacent</p>
+<button onclick="openHelp(
+'Tangent',
+'Tangent ratio: opposite/adjacent.',
+'Step 1: Identify opposite side\nStep 2: Identify adjacent side\nStep 3: Divide',
+'Example: tan(45°) = 4/4 = 1'
+)">Need Help?</button>
+</div>
+
+</div>
+
+<p style="text-align:center;"><a href="index.html">← Back to Home</a></p>
+
+<div id="helpModal" class="modal">
+<div class="modal-content">
+<h2 id="modalTitle"></h2>
+<p id="modalExplain"></p>
+<p id="modalSteps"></p>
+<p><strong id="modalExample"></strong></p>
+<button onclick="closeHelp()">Close</button>
+</div>
+</div>
+
+<footer>© 2026 Alpha Interactive Learning</footer>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Algebra | Alpha Math</title>
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+
+<header><h1>Algebra</h1></header>
+
+<div class="container lesson-grid">
+
+<div class="card">
+<h3>Variables</h3>
+<p>Symbols representing unknown values.</p>
+<button onclick="openHelp(
+'Variables',
+'A variable is an unknown value we solve for.',
+'Step 1: Identify the variable\nStep 2: Solve equation',
+'Example: x + 5 = 9 → x = 4'
+)">Need Help?</button>
+</div>
+
+<div class="card">
+<h3>Equations</h3>
+<p>Statements showing equality.</p>
+<button onclick="openHelp(
+'Equations',
+'Equations can be solved by isolating the variable.',
+'Step 1: Simplify both sides\nStep 2: Solve for variable',
+'Example: 2x = 10 → x = 5'
+)">Need Help?</button>
+</div>
+
+<div class="card">
+<h3>Factoring</h3>
+<p>Break expressions into simpler terms.</p>
+<button onclick="openHelp(
+'Factoring',
+'Factor by finding common terms.',
+'Step 1: Identify GCF\nStep 2: Rewrite expression',
+'Example: x² + 5x = x(x + 5)'
+)">Need Help?</button>
+</div>
+
+</div>
+
+<p style="text-align:center;"><a href="index.html">← Back to Home</a></p>
+
+<div id="helpModal" class="modal">
+<div class="modal-content">
+<h2 id="modalTitle"></h2>
+<p id="modalExplain"></p>
+<p id="modalSteps"></p>
+<p><strong id="modalExample"></strong></p>
+<button onclick="closeHelp()">Close</button>
+</div>
+</div>
+
+<footer>© 2026 Alpha Interactive Learning</footer>
+</body>
+</html>
